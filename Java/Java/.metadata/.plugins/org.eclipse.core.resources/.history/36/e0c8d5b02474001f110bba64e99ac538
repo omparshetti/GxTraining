@@ -1,0 +1,103 @@
+
+//	You are working on a system that needs to manage a collection of Employee objects.
+//	Each Employee has a unique ID, a name, and a department. 
+//	Your task is to implement a class EmployeeManager that manages these employees using Java collections.
+//	Specifically, you need to:
+//	1.	Add new employees to the system.
+//	2.	Remove employees by their ID.
+//	3.	Update an employee's information by their ID.
+//	4.	Find employees by their department.
+//	5.	List all employees.
+
+package Sep_16;
+
+import java.util.ArrayList;
+import java.util.Scanner;
+
+class EmployeePB{
+	int id;
+	String name;
+	String department;
+	
+	EmployeePB(int id, String name, String department){
+		this.id=id;
+		this.name=name;
+		this.department=department;
+	}
+	
+	public EmployeePB() {
+		this.id=id;
+		this.name=name;
+		this.department=department;
+	}
+
+	public String toString() {
+		return "Employee Id : "+ id + ", Employee Name : "+ name + ", Department : "+ department;
+	}
+}
+
+public class EmployeeManager {
+	
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		
+		ArrayList<EmployeePB> employee = new ArrayList<EmployeePB>();
+		System.out.println("1. Add Employee");
+		System.out.println("2. Remove Employee");
+		System.out.println("3. Update Employee");
+		System.out.println("4. Find Employee");
+		System.out.println("5. List all Employees");
+		
+		System.out.println("Enter your Choice : ");
+		int choice = sc.nextInt();
+		
+		switch(choice) {
+		case 1:
+			AddEmployee(employee);
+			break;
+		case 2:
+			RemoveEmployee(employee);
+			break;
+		default:
+			System.out.println("Enter valid input!");
+		}
+		
+
+	}
+
+	private static void AddEmployee(ArrayList<EmployeePB> employee) {
+		Scanner sc = new Scanner(System.in);
+		
+
+		
+		System.out.print("Enter Employee Id : ");
+		int id = sc.nextInt();
+		
+		System.out.print("Enter Employee Name : ");
+		String name = sc.next();
+		
+		System.out.print("Enter Employee Department : ");
+		String dept = sc.next();
+		
+		employee.add(new EmployeePB(id,name,dept));
+		
+		for(EmployeePB emp : employee) {
+			System.out.println(employee);
+		}
+		
+	}
+	
+	private static void RemoveEmployee(ArrayList<EmployeePB> employee) {
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.print("Enter the Employee's Id to remove Employee : ");
+		int id = sc.nextInt();
+		
+		EmployeePB details = new EmployeePB();
+		System.out.println(details.id);
+		
+		
+	}
+
+}

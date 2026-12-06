@@ -1,0 +1,32 @@
+package java17Features;
+
+//Effectively final and Mutable Local Variables
+
+import java.io.*;
+//example of capturing a local variable from the
+
+interface MyFunction {
+	int func(int n);
+}
+
+//Main class
+class LambdaExampleTwo {
+
+	public static void main(String[] args) {
+
+		int number = 10;
+
+		MyFunction myLambda = (n) -> {
+		
+			int value = number + n;
+
+
+//			 number++;
+			return value;
+		};
+
+		// Using the Lambda expression
+		System.out.println(myLambda.func(20));
+
+	}
+}

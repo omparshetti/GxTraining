@@ -1,0 +1,58 @@
+package Oct_3;
+
+class BankAccount implements Runnable{
+
+	private int balance = 1000;
+	private int withdraw;
+	
+	public BankAccount() {
+		// TODO Auto-generated constructor stub
+		this.withdraw = withdraw;
+	}
+	
+	public BankAccount(int withdraw) {
+		// TODO Auto-generated constructor stub
+		this.withdraw = withdraw;
+	}
+	
+	@Override
+	public void run() {
+		// TODO Auto-generated method stub
+		
+
+		System.out.println(Thread.currentThread().getName());
+		
+		if (balance >= withdraw) {
+			
+			System.out.println(Thread.currentThread().getName() + " withdraing amount " + withdraw);
+			balance -= withdraw;
+			System.out.println("Remaining balance : " + balance);
+		
+			
+		} else {
+			
+			System.out.println("Insufficient balance");
+			
+		}
+		
+	}
+	
+}
+
+public class BankEx2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		BankAccount bank = new BankAccount(600);
+		
+		Thread t1 = new Thread(bank, "Thread 1");
+		Thread t2 = new Thread(bank, "Thread 2");
+		
+		t1.start();
+		
+		
+
+	}
+
+}

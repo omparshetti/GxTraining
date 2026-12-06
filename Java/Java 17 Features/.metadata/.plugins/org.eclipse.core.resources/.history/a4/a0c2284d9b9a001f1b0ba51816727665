@@ -1,0 +1,23 @@
+package Practice;
+
+public class BankingSystem {
+    public static void main(String[] args) {
+        var savings = new SavingsAccount("OM123", 1000, 0.05);
+        var checking = new CheckingAccount("HI456", 2000);
+
+        savings.deposit(500);
+        savings.withdraw(200);
+
+        checking.deposit(1000);
+        checking.withdraw(500);
+
+        // used instanceof
+        if (savings instanceof SavingsAccount sa) {
+            sa.calculateInterest();
+        }
+
+        System.out.println("Savings Account Balance: " + savings.getBalance());
+        System.out.println("Checking Account Balance: " + checking.getBalance());
+    }
+}
+

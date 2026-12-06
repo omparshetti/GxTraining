@@ -1,0 +1,25 @@
+package Assesment_07_Oct;
+
+public class StudentManagementSystem {
+
+	public void addStudent(int addId, String addName, int addAge, String addGrade) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	public void updateStudent(int updateId, String updateName, int updateAge, String updateGrade) {
+		// TODO Auto-generated method stub
+		
+	}
+	
+	public void deleteStudent(int deleteId) {
+		// TODO Auto-generated method stub
+		
+	}
+	
+	public void displayStudents() {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

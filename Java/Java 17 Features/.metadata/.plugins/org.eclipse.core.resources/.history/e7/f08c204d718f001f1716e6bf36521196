@@ -1,0 +1,27 @@
+package java17Features;
+
+import java.time.LocalDate;
+import java.time.Period;
+import java.time.format.DateTimeFormatter;
+import java.util.Scanner;
+
+public class October_21 {
+
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		
+//		System.out.println("Enter your birthdate : ");
+//		String birthDate = sc.next();
+		
+		DateTimeFormatter dateTime = DateTimeFormatter.ofPattern("dd-MM-yyyy");
+		LocalDate birthDate = LocalDate.of(2003, 02, 26);
+		
+		LocalDate local = LocalDate.now();
+		
+		Period age = Period.between(local, birthDate);
+		System.out.println(age);
+
+	}
+
+}

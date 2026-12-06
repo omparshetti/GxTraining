@@ -1,0 +1,13 @@
+INDEX VERSION 1.4+C:\Users\oparshetti\OneDrive - GalaxE. Solutions, Inc\Desktop\Java\Java 17 Features\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3433236208.index
+1241609673.index
+838757675.index
+1449448239.index
+45664146.index
+3007800702.index
+4249862824.index
+3650522261.index
+3689519981.index
+3545028.index
+1434218737.index
+3734458405.index

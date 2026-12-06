@@ -1,0 +1,29 @@
+package com.endava.dec8;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.function.Predicate;
+import java.util.stream.Collectors;
+
+public class DivisibleBy2and3 implements IsDivisible{
+	
+	
+	
+	public static void main(String[] args) {
+		
+		List<Integer> numbers = List.of(1, 2, 3, 4, 5, 6, 7, 8, 9);
+		
+//		Check check = new Check();
+		IsDivisible isDivisible=new IsDivisible() {
+			
+			@Override
+			public boolean Check(int number) {
+				// TODO Auto-generated method stub
+				return number%2 ==0 && number%3==0;
+			}
+		};
+		numbers.stream().filter(isDivisible).collect(Collectors.toList());
+	}
+
+
+}

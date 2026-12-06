@@ -1,0 +1,205 @@
+/*
+Question: Design an employee management system where employees are stored and managed using collections. 
+The system should allow adding, removing, and updating employee details, 
+and it must include a functionality to retrieve the employees based on their performance ratings, 
+prioritizing those with higher ratings. How will you implement the system using List and PriorityQueue, 
+and how will you ensure the employees are efficiently managed?
+
+Scenario:
+
+You are tasked with developing an employee management system for a company. 
+The system must store employees, including their ID, name, department, and performanceRating. 
+Employees can be added, removed, and updated in the system. 
+Additionally, the system should prioritize employees based on their performance ratings, 
+allowing the company to quickly retrieve the top-performing employees. 
+The system must also support displaying all employees in a specific department, 
+sorted alphabetically by their name.
+
+Steps to Implement:
+
+Use a List for General Employee Storage:
+Implement a List to store employee details (ID, name, department, and performanceRating).
+Write methods to add, remove, and update employee details in the list, ensuring that employee IDs remain unique.
+Use a PriorityQueue for Performance-Based Retrieval:
+Implement a PriorityQueue to manage employees based on their performance ratings, 
+where the employees with the highest ratings are prioritized.
+Ensure the priority queue is updated when an employee’s rating changes or an employee is removed from the system.
+Display Employees by Department:
+Create a method to filter employees by department using the list, and sort them alphabetically by name.
+Ensure that this functionality does not interfere with the PriorityQueue's structure, 
+which focuses on performance ratings.
+Handling Performance-Based Retrieval:
+Implement functionality to retrieve the top-performing employees from the PriorityQueue.
+Discuss the complexity of maintaining the PriorityQueue, 
+especially when adding or updating employee ratings, and suggest strategies for keeping the retrieval efficient.
+
+*/
+
+package Assesment_4_Oct;
+
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+import java.util.PriorityQueue;
+import java.util.Scanner;
+
+public class EmployeeManagement {
+	
+	private List<Employee> employeeList;
+	private PriorityQueue<Employee> employeeQueue;
+	
+	public EmployeeManagement() {
+		employeeList = new ArrayList<Employee>();
+		employeeQueue = new PriorityQueue<>(Comparator.comparingDouble(e -> e.getPerformanceRating()));
+	}
+
+	private void addEmployee(Employee employee) {
+		
+		employeeList.add(employee);
+		employeeQueue.add(employee);
+		
+	}
+	
+	private void removeEmployee(int removeId) {
+		
+		boolean found = false;
+		for(Employee e : employeeList) {
+			
+			if(e.getId() == removeId) {
+				employeeList.remove(e);
+				found = true;
+			}
+		}
+		
+		if (found == false) {
+			System.out.println("Employee not found!");
+		}
+		
+		
+	}
+	
+	private void updateEmployee(int updateId, String newName, String newDepartment, double newRating) {
+		// TODO Auto-generated method stub
+		
+	}
+	
+	private List<Employee> topPerfromingEmployees(int topPerformers) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+	
+	private List<Employee> employeesByDepartment(String dept) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+	
+	private void displayEmployee() {
+		// TODO Auto-generated method stub
+		
+		System.out.println(employeeList.toString());
+		
+	}
+	
+	public static void main(String[] args) {
+		
+		EmployeeManagement em = new EmployeeManagement();
+		
+		Scanner sc = new Scanner(System.in);
+		
+		int continueChoice = 1;
+		
+		do {
+			System.out.println("Welcome to Employee Management System!");
+			System.out.println("1.Add Employee \n2.Remove Employee \n3.Update Employee \n4.Performing Employee \n5.Get Employees by Department \n6.Display Employee \n7.Exit");
+			int choice = sc.nextInt();
+			
+			switch (choice) {
+			case 1:
+				System.out.println("Enter ID : ");
+				int id = sc.nextInt();
+				
+				System.out.println("Enter Name : ");
+				String name = sc.next();
+				
+				System.out.println("Enter Department : ");
+				String department = sc.next();
+				
+				System.out.println("Enter Performance Rating : ");
+				double rating = sc.nextDouble();
+				
+				em.addEmployee(new Employee(id, name, department, rating));
+				
+				break;
+
+			case 2 :
+				
+				System.out.println("Enter Employee id to remove : ");
+				int removeId = sc.nextInt();
+				
+				em.removeEmployee(removeId);
+				
+				break;
+				
+			case 3 :
+				
+				System.out.println("Enter Id of the Employee to update : ");
+				int updateId = sc.nextInt();
+				
+				System.out.println("Enter New name : ");
+				String newName = sc.next();
+				
+				System.out.println("Enter New Department : ");
+				String newDepartment = sc.next();
+				
+				System.out.println("Enter New Performance Rating : ");
+				double newRating = sc.nextDouble();
+				
+				em.updateEmployee(updateId, newName, newDepartment, newRating);
+				
+				break;
+				
+			case 4 : 
+				System.out.println("Enter number of top preformers : ");
+				int topPerformers = sc.nextInt();
+				
+				List<Employee> top = em.topPerfromingEmployees(topPerformers);
+				System.out.println("Top Performers : " + topPerformers);
+				
+				break;
+				
+			case 5 : 
+				System.out.println("Enter the Department : ");
+				String dept = sc.next();
+				List<Employee> departmentEmployees = em.employeesByDepartment(dept);
+				System.out.println("Employees in " + dept + " department : " + departmentEmployees);
+				
+				break;
+				
+			case 6 :
+				
+				em.displayEmployee();
+				
+				break;
+			
+			case 7 :
+				
+				return;
+				
+				
+			default:
+				System.err.println("Enter the valid choice!");
+				
+				break;
+			}
+			
+			System.out.println("Do you want to Continue? 1.Yes 2.No");
+			continueChoice = sc.nextInt();
+			
+		} while (continueChoice!=2);
+
+	}
+
+	
+
+	
+}

@@ -1,0 +1,37 @@
+package java17Features;
+
+interface Reference {
+	void ref();
+}
+
+public class MethodReferences {
+
+	// static method reference
+//	public static void SayHi() {
+//		System.out.println("Hiiiii.....");
+//	}
+//	
+//	public static void main(String[] args) {
+//		
+//		Reference output = MethodReferences::SayHi;
+//		output.ref();
+//
+//	}
+
+	// instance method reference
+
+	public void SayHi() {
+		System.out.println("Hii....");
+	}
+
+	public static void main(String[] args) {
+		MethodReferences methods = new MethodReferences();
+
+		Reference output = methods::SayHi;
+		
+		output.ref();
+		
+
+	}
+
+}

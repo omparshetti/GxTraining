@@ -1,0 +1,24 @@
+package com.endava.dec8;
+
+import java.util.Scanner;
+
+public class Addition {
+	
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		int number1 = sc.nextInt();
+		int number2 = sc.nextInt();
+		int number3 = sc.nextInt();
+		
+		String num1String = Integer.toString(number1);
+		
+		if(num1String == null){
+			num1String = "100";
+			number1 =Integer.parseInt(num1String);
+		}
+		
+		
+	}
+
+}

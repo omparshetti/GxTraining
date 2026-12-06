@@ -1,0 +1,79 @@
+package Nov_27;
+
+import java.io.IOException;
+import java.net.URI;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+import java.net.http.HttpResponse.BodyHandlers;
+import java.util.Scanner;
+
+public class ApiAssesment {
+	
+	private static final HttpClient client = HttpClient.newHttpClient();
+	
+	public static String fetchUserData(String userId) throws IOException, InterruptedException, UserNotFoundException {
+
+		HttpRequest request = HttpRequest.newBuilder().uri(URI.create("https://jsonplaceholder.typicode.com/users/" + userId)).GET().build();
+		HttpResponse<String> response = client.send(request, BodyHandlers.ofString());
+		
+		if(response.statusCode() == 404) {
+			System.out.println("User not found");
+//			throw new UserNotFoundException("Invalid userId! User not found!...");
+
+		}
+		
+		return response.body();
+	
+	}
+	public static String createPost(String userId, String title, String body) throws IOException, InterruptedException {
+
+		String json = "{\"userId\":\"%s\",\"title\":\"%s\",\"body\":\"%s\"".formatted(userId, title, body);
+				System.out.println(json);
+				
+		HttpRequest request = HttpRequest.newBuilder()
+                .uri(URI.create("https://jsonplaceholder.typicode.com/users"))
+                .header("Content-Type", "application/json")
+                .POST(HttpRequest.BodyPublishers.ofString(json))
+                .build();
+
+        HttpResponse<String> response = client.send(request, BodyHandlers.ofString());
+
+		
+		
+		return response.body();
+	}
+	
+	class UserNotFoundException extends Exception{
+		public UserNotFoundException(String message) {
+			super(message);
+		}
+	}
+	
+	
+	public static void main(String[] args) throws IOException, InterruptedException, UserNotFoundException {
+		
+		Scanner sc = new Scanner(System.in);
+//		
+//		System.out.println("Enter the usedId to fetch data : ");
+//		String userId = sc.next();
+//		
+//		try {
+//			System.out.println(fetchUserData(userId));
+//		} catch (IOException | InterruptedException | UserNotFoundException e) {
+//			// TODO Auto-generated catch block
+//			e.printStackTrace();
+//		}
+		
+		System.out.println("Enter userId : ");
+		String createUserId = sc.next();
+		
+		System.out.println("Enter Title : ");
+		String createTitle = sc.next();
+		
+		System.out.println("Enter Body : ");
+		String createBody = sc.next();
+		
+		System.out.println(createPost(createUserId, createTitle, createBody));
+	}
+}

@@ -1,0 +1,23 @@
+
+// 4.	Write a Java program to read the contents of a file into a byte array.
+
+package Sep_19;
+
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+
+public class Question4 {
+
+	public static void main(String[] args) throws IOException {
+		// TODO Auto-generated method stub
+		Path path = Paths.get("C:\\\\Users\\\\oparshetti\\\\OneDrive - GalaxE. Solutions, Inc\\\\Desktop\\\\Java\\\\Java\\\\daily_2\\\\src\\\\Sep_19\\\\Question1.txt");
+		
+		byte[] byteArray = Files.readAllBytes(path);
+		
+		System.out.println(byteArray);
+		
+	}
+
+}

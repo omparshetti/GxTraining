@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+ https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+
+	<bean class="AnimeSeries.AnimeSeries" name="parentBean">
+		<property name="animeName" value="One Piece"></property>
+		<property name="animeId" value="1"></property>
+		<property name="animeWriter" value="Echiro Oda"></property>
+		<property name="animeCharacters"
+			value="Luffy, Zoro, Sanji, Nami, Ussop"></property>
+	</bean>
+
+	<bean class="AnimeSeries.AnimeSeries" name="childBean"
+		parent="parentBean">
+		<property name="animeDuration" value="24"></property>
+	</bean>
+
+
+	
+
+</beans>

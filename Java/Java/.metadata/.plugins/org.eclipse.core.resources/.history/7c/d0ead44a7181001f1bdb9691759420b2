@@ -1,0 +1,20 @@
+package Assesment_Oct_3;
+
+public class Inventory {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+	public void removeProduct(int removeId) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	public void addProduct(String catagory, int id, String name, double price, int quantity) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

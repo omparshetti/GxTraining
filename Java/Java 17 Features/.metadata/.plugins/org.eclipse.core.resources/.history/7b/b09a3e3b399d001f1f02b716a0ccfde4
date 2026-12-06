@@ -1,0 +1,103 @@
+package Java_21_Features;
+
+import java.lang.reflect.Constructor;
+import java.lang.reflect.Field;
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
+import java.lang.reflect.Parameter;
+
+// creating the person class
+class Person {
+
+	// creating fields
+	private String name;
+	private int age;
+
+	// creating constructor
+	Person(String name, int age) {
+		this.name = name;
+		this.age = age;
+	}
+
+	// creating two methods
+	void MethodOne() {
+		System.out.println("This is method One");
+	}
+
+	void MethodTwo() {
+		System.out.println("This is method Two");
+	}
+
+}
+
+public class ReflectionApi {
+	public static void main(String[] args) throws NoSuchFieldException, SecurityException, IllegalArgumentException,
+			IllegalAccessException, NoSuchMethodException {
+
+		Object person = new Person(null, 0);
+
+		// getting details of the fields
+		Field[] fields = person.getClass().getDeclaredFields();
+		for (Field field : fields) {
+			System.out.println(field.getName());
+		}
+
+		System.out.println("____________________________________");
+
+		// details of the constructor
+		Constructor<?>[] constructors = person.getClass().getDeclaredConstructors();
+		for (Constructor<?> constructor : constructors) {
+			System.out.println(constructor.getName());
+		}
+
+		System.out.println("____________________________________");
+
+		// details of the methods
+		Method[] methods = person.getClass().getDeclaredMethods();
+		for (Method method : methods) {
+			System.out.println(method.getName());
+			System.out.println(method.getParameterTypes());
+			System.out.println(method.getReturnType());
+		}
+
+		System.out.println("____________________________________");
+
+		// not printing -
+		Method methodOne = person.getClass().getDeclaredMethod("MethodOne");
+		System.out.println(methodOne.getName());
+
+		Class<?>[] parameters = methodOne.getParameterTypes();
+		for (Class<?> parameterTypes : parameters) {
+			System.out.println(parameterTypes.getName());
+		}
+
+//		Class<?>[] parameters = methods.getParameterTypes();
+//		for(Class<?> parameter : parameters) {
+//			System.out.println(parameter.getName());
+//		}
+
+		System.out.println("____________________________________");
+
+		// Modifying Fields -
+		Field nameField = person.getClass().getDeclaredField("name");
+		nameField.setAccessible(true);
+		nameField.set(person, "nameFieldUpdated");
+		System.out.println(nameField.get(person));
+
+		// Modifying Constructor -
+
+		Class<?> clazz = person.getClass();
+		Method method = clazz.getDeclaredMethod("MethodOne");
+		method.setAccessible(true);
+
+		Person persons = new Person(null, 0);
+		try {
+			method.invoke(persons, args); // invokes the method and executes the method
+		} catch (IllegalAccessException | InvocationTargetException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+
+	}
+
+}

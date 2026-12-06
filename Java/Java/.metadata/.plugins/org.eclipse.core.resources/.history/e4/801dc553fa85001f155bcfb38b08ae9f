@@ -1,0 +1,59 @@
+/*
+Question :  You are tasked with designing and implementing a Banking System that 
+models different types of bank accounts and allows for basic banking operations. 
+The system should be designed using core object-oriented concepts such as 
+abstraction, encapsulation, interfaces, and polymorphism.
+
+Scenario:
+
+The system should support the following:
+A BankAccount class, which defines common attributes like accountNumber and balance. 
+This class should be abstract and have a method for depositing money, 
+and an abstract method for withdrawing money.
+
+The system should have two specific account types:
+SavingsAccount: This account should calculate interest on the balance and add it to the account periodically.
+
+CheckingAccount: This account allows deposits and withdrawals but does not accrue interest.
+
+An Interest Calculation Interface: Design an interface that contains a method for calculating interest. 
+Only the SavingsAccount will implement this interface.
+
+Demonstrate the use of polymorphism by handling both types of accounts (SavingsAccount and CheckingAccount) 
+using a single reference type (e.g., BankAccount). 
+Perform deposit and withdrawal operations on both account types.
+Steps to Implement:
+
+ 1. Design the BankAccount Abstract Class:
+Define common attributes and methods (e.g., deposit(), withdraw(), getBalance()).
+Ensure the balance and accountNumber fields are protected using encapsulation 
+(i.e., private fields with getter and setter methods).
+Include abstract methods to enforce specific behaviors for each account type.
+
+2. Create the Interest Calculation Interface:
+Define an interface that has a method for calculating interest.
+Ensure that only the SavingsAccount implements this interface to calculate 
+and add interest to the balance.
+
+3. Implement the SavingsAccount and CheckingAccount Classes:
+Create a SavingsAccount class that implements interest calculation 
+and has specific rules for withdrawal.
+Create a CheckingAccount class that only supports basic deposit and withdrawal functionality.
+
+4. Demonstrate Polymorphism:
+In your test scenario, handle both SavingsAccount and CheckingAccount instances 
+using a BankAccount reference type.
+Perform common operations like depositing and withdrawing money
+*/
+
+
+package Assesmant_9_Oct;
+
+public class Main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

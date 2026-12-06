@@ -1,0 +1,4 @@
+package Practice;
+
+public record InterestRate(double rate) {}
+

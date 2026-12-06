@@ -1,0 +1,29 @@
+package Java9Features;
+
+//Private methods cannot be abstract.
+//They can only be used within the interface.
+//Private static methods can be used inside both static and non-static methods.
+//Private non-static methods cannot be used inside private static methods
+
+interface DemoPrivate{
+	
+	private void demo() {
+		System.out.println("This is demo method");
+	}
+	
+	private static void display() {
+		System.out.println("This is display method");
+	}
+}
+
+public class PrivateMethods {
+
+	public static void main(String[] args) {
+		
+		DemoPrivate demo = new DemoPrivate() {
+			
+		};
+
+	}
+
+}

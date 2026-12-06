@@ -1,0 +1,40 @@
+package Assesment_07_Oct;
+
+import java.io.BufferedWriter;
+import java.io.FileWriter;
+import java.io.IOException;
+
+public class StudentManagementSystem {
+
+	public void addStudent(int addId, String addName, int addAge, String addGrade){
+		
+		Student student = new Student(addId, addName, addAge, addGrade);
+		
+		try(BufferedWriter writer = new BufferedWriter(new FileWriter("student.txt", true))) {
+			writer.write(student.toString());
+            writer.newLine();
+            System.out.println("Student added successfully.");
+
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+	}
+
+	public void updateStudent(int updateId, String updateName, int updateAge, String updateGrade) {
+		// TODO Auto-generated method stub
+		
+	}
+	
+	public void deleteStudent(int deleteId) {
+		// TODO Auto-generated method stub
+		
+	}
+	
+	public void displayStudents() {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

@@ -1,0 +1,5 @@
+{
+   "weather": {  "date": "2024-05-12",  "max_temp": "28°C",  "min_temp": "22°C",  "condition": "Sunny"},
+   "Traffic : [  {    "id": 1,    "road_name": "Outer Ring Road",    "location": "Koramangala",    "congestion_level": "severe",    "vehicles_per_hour": 250  },  {    "id": 2,    "road_name": "NICE Road",    "location": "Electronic City",    "congestion_level": "very heavy",    "vehicles_per_hour": 180  },  {    "id": 3,    "road_name": "Bellary Road",    "location": "Whitefield",    "congestion_level": "heavy",    "vehicles_per_hour": 220  }],
+   "Air Quality : [  {    "station_id": 1,    "location": "Koramangala",    "pm25": 30,    "aqi": 60,    "status": "Moderate"  },  {    "station_id": 2,    "location": "Electronic City",    "pm25": 40,    "aqi": 80,    "status": "Unhealthy for sensitive groups"  },  {    "station_id": 3,    "location": "Whitefield",    "pm25": 25,    "aqi": 55,    "status": "Good"  }]
+}

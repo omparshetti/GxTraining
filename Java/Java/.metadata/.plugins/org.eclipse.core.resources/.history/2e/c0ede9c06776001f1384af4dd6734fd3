@@ -1,0 +1,26 @@
+package Sep_19;
+
+
+public class Main {
+    private static float temp()
+
+    {
+
+                    float sum = 21;
+
+                   return(--(sum));
+
+    }
+
+    public static void main(String[] args)
+
+    {
+
+    	Main test = new Main();
+
+                   System.out.println(test.temp());
+
+    }
+
+
+}

@@ -1,0 +1,30 @@
+package October_22;
+
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.ExecutionException;
+
+public class CompletableFutureEx {
+
+	public static void main(String[] args) {
+		
+		CompletableFuture<String> future = CompletableFuture.supplyAsync(() -> {
+			return "This is Supply Async";
+		});
+		
+		CompletableFuture<Void> futureTwo = CompletableFuture.runAsync(() -> {
+			System.out.println("This is Run Async");
+		});
+		
+		try {
+			System.out.println(future.get());
+//			System.out.println(futureTwo);
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (ExecutionException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+}

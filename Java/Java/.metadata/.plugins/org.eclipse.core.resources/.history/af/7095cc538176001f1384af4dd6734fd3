@@ -1,0 +1,17 @@
+
+// 7.You are tasked with developing a Java program that performs multiple file handling operations for a student records management system. The operations should include:
+//		1.Reading from an input file:
+//		  The file contains student records in the following format:
+//		  StudentID, Name, Grade
+
+
+package Sep_19;
+
+public class Question7 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

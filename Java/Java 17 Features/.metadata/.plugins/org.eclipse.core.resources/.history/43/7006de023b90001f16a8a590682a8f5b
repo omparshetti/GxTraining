@@ -1,0 +1,33 @@
+package October_22;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.function.Predicate;
+
+class People{
+	String name;
+	int age;
+	
+	public People(String name, int age) {
+		this.name = name;
+		this.age = age;
+	}
+	
+	public String toString(){
+		return "Name : " + name + ", Age : " + age;
+	}
+}
+
+public class StreamEx1 {
+
+	public static void main(String[] args) {
+		
+		List<People> people = new ArrayList<People>();
+		people.add(new People("Om", 21));
+		people.add(new People("Rohit", 10));
+		people.add(new People("Virat", 39));
+		
+		people.stream().filter(i->i.age>18).toList().forEach(System.out::println);
+	}
+
+}

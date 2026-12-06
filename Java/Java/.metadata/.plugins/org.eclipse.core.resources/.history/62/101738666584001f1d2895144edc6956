@@ -1,0 +1,53 @@
+/*
+Question : Design a file-based student management system that stores student records in a file 
+and provides functionalities to retrieve, update, and delete student data. 
+The system should also allow users to search for students based on certain criteria 
+(e.g., by name or ID) and read/write the data efficiently using file handling mechanisms. 
+How will you implement these file operations while ensuring the integrity of the student data?
+
+Scenario:
+
+You are tasked with developing a student management system that stores student information 
+(such as ID, name, age, and grade) in a text file. 
+The system should:
+
+Create a new student record and write it to a file.
+Update an existing student’s details.
+Delete a student’s record from the file based on their ID.
+Search for student records by either ID or a partial name match.
+Display all student records stored in the file.
+Steps to Implement:
+
+Writing New Student Records:
+Implement a method to create and add a new student record (ID, name, age, grade) to the file. 
+The record should be appended to the file, ensuring no data is overwritten.
+Make sure each student has a unique ID and validate before adding the record.
+Updating an Existing Student’s Details:
+Write a method to update an existing student’s record in the file by searching for the student based on their ID. 
+After locating the record, modify the necessary details (e.g., name, age, or grade) 
+and write the updated record back to the file.
+Ensure that the file structure remains consistent after the update.
+Deleting a Student’s Record:
+Implement a method to delete a student’s record from the file based on their ID. 
+This will involve reading the file, finding the student, and removing their details.
+After deleting the record, ensure the file is rewritten without the deleted entry.
+Searching for Students by ID or Name:
+Write a method that allows users to search for students by ID or perform a partial name search. 
+This requires reading through the file and displaying all matching records.
+Ensure that both exact and partial matches return relevant results.
+Displaying All Students:
+Implement a feature to read and display all student records stored in the file, 
+showing the data in a structured format.
+*/
+
+
+package Assesment_07_Oct;
+
+public class Main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

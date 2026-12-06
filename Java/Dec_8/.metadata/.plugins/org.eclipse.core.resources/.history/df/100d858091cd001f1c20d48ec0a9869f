@@ -1,0 +1,30 @@
+package com.endava.dec8;
+
+import java.util.function.Predicate;
+
+
+public class DivisibleBy2and3 implements IsDivisible{
+	
+	
+	
+	public static void main(String[] args) {
+		
+		int [] numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9};
+		
+//		Check check = new Check();
+		
+		for(int num : numbers) {
+			Check(num);
+		}
+	}
+
+	@Override
+	public boolean Check(int number) {
+		
+//		Predicate<Integer> isDivisible = n -> n%2==0 && n%3==0;
+		
+		
+		return number%2 ==0 && number%3==0;
+	}
+
+}

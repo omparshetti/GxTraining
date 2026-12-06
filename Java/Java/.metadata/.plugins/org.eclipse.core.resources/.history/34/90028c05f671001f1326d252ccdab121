@@ -1,0 +1,35 @@
+package Sep_13;
+
+class Car{
+	public int carId;
+	public String model;
+	public String make;
+	public String licensePlate;
+	public boolean availability;
+	
+	void Car(int carId, String model, String make, String liscensePlate, boolean availability){
+		this.carId=carId;
+		this.model=model;
+		this.make=make;
+		this.licensePlate=licensePlate;
+		this.availability=availability;	
+	}
+	
+	
+}
+
+class Customer{
+	
+}
+
+
+
+
+public class Question2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

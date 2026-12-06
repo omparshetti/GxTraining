@@ -1,0 +1,16 @@
+
+// 5.	Write a Java program to find the longest word in a text file.
+
+package Sep_19;
+
+import java.io.File;
+
+public class Question5 {
+
+	public static void main(String[] args) {
+
+		File path = new File("");
+
+	}
+
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+ https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- Constructor Arguments -->
+	<!-- By Index -->
+	<bean class="Nov_14.ConstructorArguments"
+		name="constructorBeanByindex">
+		<constructor-arg name="age" index="1" value="21"></constructor-arg>
+		<constructor-arg name="name" index="0" value="Om"></constructor-arg>
+		<constructor-arg name="address" index="2"
+			value="Solapur"></constructor-arg>
+	</bean>
+
+	<!-- By name -->
+	<bean class="Nov_14.ConstructorArguments" name="constructorBeanByName">
+		<constructor-arg name="name"  value="Om"></constructor-arg>
+		<constructor-arg name="age"  value="21"></constructor-arg>
+		<constructor-arg name="address" value="Solapur"></constructor-arg>
+	</bean>
+
+
+	<!-- By type -->
+	<bean  id = "idByType" class="Nov_14.ConstructorArguments"
+		name="constructorBeanByType">
+		<constructor-arg name="age" type="int" value="21"></constructor-arg>
+		<constructor-arg name="name" type="String" value="Om"></constructor-arg>
+		<constructor-arg name="address" index="2"
+			value="Solapur"></constructor-arg>
+	</bean>
+	
+	<alias name="idByType" alias="newAge"/>
+	
+</beans>

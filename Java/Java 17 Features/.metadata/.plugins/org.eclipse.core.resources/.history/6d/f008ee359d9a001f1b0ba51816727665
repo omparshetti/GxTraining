@@ -1,0 +1,24 @@
+package Practice;
+
+public final class SavingsAccount extends BankAccount implements InterestCalculation {
+    private final double interestRate;
+
+    public SavingsAccount(String accountNumber, double balance, double interestRate) {
+        super(accountNumber, balance);
+        this.interestRate = interestRate;
+    }
+
+    @Override
+    public void withdraw(double amount) {
+        if (amount > 0 && amount <= getBalance()) {
+            updateBalance(getBalance() - amount);
+        }
+    }
+
+    @Override
+    public void calculateInterest() {
+        double interest = getBalance() * interestRate;
+        deposit(interest);
+    }
+}
+

@@ -1,0 +1,15 @@
+package Practice;
+
+public final class CheckingAccount extends BankAccount {
+
+    public CheckingAccount(String accountNumber, double balance) {
+        super(accountNumber, balance);
+    }
+
+    @Override
+    public void withdraw(double amount) {
+        if (amount > 0 && amount <= getBalance()) {
+            updateBalance(getBalance() - amount);
+        }
+    }
+}

@@ -1,0 +1,12 @@
+package com.endava.dec8;
+
+import java.util.stream.Stream;
+
+public class AdditionUsingJava8 {
+	
+	public static void main(String[] args) {
+		
+		
+	}
+
+}

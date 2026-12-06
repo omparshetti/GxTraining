@@ -1,0 +1,11 @@
+INDEX VERSION 1.134
+C:\Users\oparshetti\OneDrive - GalaxE. Solutions, Inc\Desktop\Java\Java 17 Features\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2037055641.index
+\WebServlets\src\main\java
+C:\Users\oparshetti\OneDrive - GalaxE. Solutions, Inc\Desktop\Java\Java 17 Features\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3628836338.index
+\ServletProject\src\main\java
+C:\Users\oparshetti\OneDrive - GalaxE. Solutions, Inc\Desktop\Java\Java 17 Features\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\103753973.index
+\MVC\src\main\java
+C:\Users\oparshetti\OneDrive - GalaxE. Solutions, Inc\Desktop\Java\Java 17 Features\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2249714512.index
+\WebServlets\src\main\java
+C:\Users\oparshetti\OneDrive - GalaxE. Solutions, Inc\Desktop\Java\Java 17 Features\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\173051310.index
+\ProjectUsingServlet\src\main\java

@@ -1,0 +1,63 @@
+package java17Features;
+
+import java.util.ArrayList;
+import java.util.Collections;
+
+interface Operation {
+	int operation(int a, int b);
+}
+
+public class LambdExampleOne {
+
+	public static void main(String[] args) {
+
+		ArrayList<Integer> arrayList = new ArrayList<Integer>();
+
+		arrayList.add(3);
+		arrayList.add(4);
+		arrayList.add(5);
+		arrayList.add(6);
+		arrayList.add(7);
+
+		// here lambda is used for printing the values
+		arrayList.forEach(n -> System.out.print(n + " "));
+		System.out.println();
+
+		// printing even numbers
+		arrayList.forEach(n -> {
+			if (n % 2 == 0) {
+				System.out.print(n + " ");
+			}
+		});
+
+		// adding two integers by using functional interface and lambda expression
+		Operation addition = (a, b) -> a + b;
+		System.out.println("\n" + addition.operation(4, 5));
+		
+		// second way - make the method in the interface as void and execute it
+//		Operation addition = (a, b) -> System.out.println(a + b);
+//		addition.operation(4, 5);
+		
+		
+		// Using lambda expression in place of comparator object for defining our own sorting in collections.
+		
+		ArrayList<Integer> arrayList2 = new ArrayList<Integer>();
+		arrayList2.add(40);
+		arrayList2.add(20);
+		arrayList2.add(30);
+		arrayList2.add(50);
+		arrayList2.add(10);
+		
+		// return 1 if the 1st object is greater than 2nd, returns -1 if 1st is less than 2nd, else 0
+		Collections.sort( arrayList2, (a, b) -> (a > b) ? 1 : 
+												(a < b) ? -1  : 0 );
+		System.out.println(arrayList2);
+		
+		// sorting in reverse order
+		Collections.sort( arrayList2, (a, b) -> (a > b) ? -1 : 
+								   (a < b) ? 1  : 0);
+		System.out.println(arrayList2);
+		
+	}
+
+}

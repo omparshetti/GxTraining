@@ -1,0 +1,101 @@
+package Sep_13;
+
+abstract class MediaItem{
+	public String title[]= {"Book1","Book2","Book3"};
+	public String author[] = {"Author1","Author2","Author3"};
+	public String[] publicationDate ={"27 Dec 2019", "26 Feb 2003", "11 Oct 2011"};
+	
+	abstract void getDetails(); 
+	abstract void calculateLateFee();
+}
+
+interface Borrowable{
+	void borrow();
+	void returnItem();
+}
+
+// Concrete class
+class Book extends MediaItem implements Borrowable{
+	
+	public int[] isBookNumber= {1,2,3};
+	
+	@Override
+	public void borrow() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void returnItem() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	void getDetails() {
+		for(int i=0; i<title.length; i++) {
+			System.out.print(title[i]);
+		}
+		for(int i=0; i<author.length; i++) {
+			System.out.print(author[i]);
+		}
+		for(int i=0; i<publicationDate.length; i++) {
+			System.out.print(publicationDate[i]);
+		}
+		for(int i=0; i<isBookNumber.length; i++) {
+			System.out.print(isBookNumber[i]);
+		}
+		
+//		System.out.println(author);
+//		System.out.println(publicationDate);
+//		System.out.println(isBookNumber);
+	}
+
+	@Override
+	void calculateLateFee() {
+		// TODO Auto-generated method stub
+		
+	}
+	
+}
+
+class Magazine extends MediaItem implements Borrowable{
+
+	public int issueNumber;
+	
+	@Override
+	public void borrow() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void returnItem() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	void getDetails() {
+		
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	void calculateLateFee() {
+		// TODO Auto-generated method stub
+		
+	}
+	
+}
+
+public class Question1 {
+
+	public static void main(String[] args) {
+		MediaItem book = new Book();
+		book.getDetails();
+
+	}
+
+}

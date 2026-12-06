@@ -1,0 +1,55 @@
+package Sep_13;
+
+class Car{
+	public int carId;
+	public String model;
+	public String make;
+	public String licensePlate;
+	public boolean availability;
+	
+	void Car(int carId, String model, String make, String liscensePlate, boolean availability){
+		this.carId=carId;
+		this.model=model;
+		this.make=make;
+		this.licensePlate=licensePlate;
+		this.availability=availability;	
+	}
+	
+	public int getcarId(){
+		return carId;
+	}
+	
+	public String getModel() {
+		return model;
+	}
+	
+	public String getMake() {
+		return make;
+	}
+	
+	public String getlicensePlate() {
+		return licensePlate;
+	}
+	
+	public boolean getAvailability() {
+		return availability;
+	}
+}
+
+class Customer{
+	public int customerId;
+	public String name;
+	public List<rentedCars>
+}
+
+
+
+
+public class Question2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

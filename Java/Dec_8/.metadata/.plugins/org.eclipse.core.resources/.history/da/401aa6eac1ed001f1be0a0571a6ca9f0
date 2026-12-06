@@ -1,0 +1,5 @@
+package com.endava.junit.assertion;
+
+public class TestJunit {
+
+}

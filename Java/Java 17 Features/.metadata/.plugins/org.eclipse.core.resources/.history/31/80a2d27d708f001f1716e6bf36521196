@@ -1,0 +1,23 @@
+package java17Features;
+
+interface NewFunction {
+	int IncreaseCount(int count);
+}
+
+public class October_21 {
+
+	int num = 0;
+
+	public static void main(String[] args) {
+
+		NewFunction increaseCount = (count) -> count += 1;
+
+		System.out.println(increaseCount.IncreaseCount(0));
+		
+		October_21 update = new October_21();
+		
+		update.num += 1;
+
+	}
+
+}

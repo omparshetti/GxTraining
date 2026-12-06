@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+ https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="parentBean" class="Nov_14.Vehicle">
+		<property name="vehicleId" value="1"></property>
+		<property name="vehicleType" value="Car"></property>
+	</bean>
+
+	<bean id="childBean" class="Nov_14.Vehicle"
+		parent="parentBean">
+		<property name="vehicleModel" value="TATA"></property>
+		<property name="vehicleColour" value="White"></property>
+	</bean>
+
+</beans>

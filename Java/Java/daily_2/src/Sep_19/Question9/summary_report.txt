@@ -1,0 +1,3 @@
+Total number of books processed: 5
+Total number of unique authors: 5
+List of deleted book titles: 1984, Moby Dick

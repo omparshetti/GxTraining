@@ -1,0 +1,14 @@
+package com.gx.practice;
+
+import com.gx.data.*;
+
+public class TestDataTwo {
+
+	public static void main(String[] args) {
+		
+		TestDataOne testData = new TestDataOne();
+		testData.display();
+
+	}
+
+}

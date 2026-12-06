@@ -1,0 +1,18 @@
+package java17Features;
+
+interface NewFunction{
+	int IncreaseCount(int count);
+}
+
+public class October_21 {
+
+	public static void main(String[] args) {
+		
+		NewFunction increaseCount = (count) -> count++; 
+		
+		System.out.println(Integer.parseInt(increaseCount) );
+		
+
+	}
+
+}

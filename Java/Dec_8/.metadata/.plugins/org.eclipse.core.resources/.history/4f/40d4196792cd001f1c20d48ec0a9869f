@@ -1,0 +1,30 @@
+package com.endava.dec8;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.function.Predicate;
+import java.util.stream.Collectors;
+
+public class DivisibleBy2and3 implements IsDivisible{
+	
+	
+	
+	public static void main(String[] args) {
+		
+		List<Integer> numbers = List.of(1, 2, 3, 4, 5, 6, 7, 8, 9);
+		
+//		Check check = new Check();
+		
+		numbers.stream().filter(Check).collect(Collectors.toList());
+	}
+
+	@Override
+	public boolean Check(int number) {
+		
+//		Predicate<Integer> isDivisible = n -> n%2==0 && n%3==0;
+		
+		
+		return number%2 ==0 && number%3==0;
+	}
+
+}

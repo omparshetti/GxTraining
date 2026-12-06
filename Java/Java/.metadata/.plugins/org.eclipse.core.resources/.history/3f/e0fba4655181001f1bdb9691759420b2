@@ -1,0 +1,51 @@
+package Oct_3;
+
+import java.util.concurrent.locks.Lock;
+import java.util.concurrent.locks.ReentrantLock;
+
+class Bank{
+
+	int balance = 1000;
+	private final Lock demo = new ReentrantLock();
+	
+	public  void run(int amount) {
+		// TODO Auto-generated method stub
+		
+		System.out.println(Thread.currentThread().getName());
+		
+		if (balance >= amount) {
+			demo.lock();
+			System.out.println(Thread.currentThread().getName() + " withdraing amount " + amount);
+			balance -= amount;
+			System.out.println("Remaining balance : " + balance);
+		
+			
+		} else {
+			demo.lock();
+			System.out.println("Insufficient balance");
+			
+		}
+		
+	}
+	
+}
+
+public class BankAccount {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		Bank bank = new Bank();
+		
+		Thread t1 = new Thread(() -> bank.run(600), "Thread 1");
+        Thread t2 = new Thread(() -> bank.run(500), "Thread 2");
+ 
+        
+        t1.start();
+        t2.start();
+		
+
+		
+	}
+
+}

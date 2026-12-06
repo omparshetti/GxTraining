@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.eclipse.jdt.launching.localJavaApplication">
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+        <listEntry value="/Assesment_04Oct/src/Assesment_4_Oct/EmployeeManagement.java"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+        <listEntry value="1"/>
+    </listAttribute>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_EXCLUDE_TEST_CODE" value="true"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="Assesment_4_Oct.EmployeeManagement"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value="Assesment_04Oct"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="Assesment_04Oct"/>
+</launchConfiguration>

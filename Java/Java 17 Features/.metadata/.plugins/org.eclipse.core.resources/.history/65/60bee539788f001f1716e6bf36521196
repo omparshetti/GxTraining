@@ -1,0 +1,20 @@
+package java17Features;
+
+interface Reference {
+	void ref();
+}
+
+public class MethodReferences {
+
+	public static void SayHi() {
+		System.out.println("Hiiiii.....");
+	}
+	
+	public static void main(String[] args) {
+		
+		Reference output = MethodReferences::SayHi;
+		output.ref();
+
+	}
+
+}

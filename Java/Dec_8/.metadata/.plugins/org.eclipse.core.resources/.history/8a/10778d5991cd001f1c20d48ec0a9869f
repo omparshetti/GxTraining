@@ -1,0 +1,6 @@
+package com.endava.dec8;
+
+@FunctionalInterface
+public interface IsDivisible {
+	boolean check(int number);
+}

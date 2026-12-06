@@ -1,0 +1,47 @@
+/*
+Question : Design an inventory management system for a retail store 
+where products are categorized and managed using collections. 
+Each product should have a unique ID within its category, and the system must support product addition, removal, and updates. 
+Additionally, the system should allow users to search for products by partial name across all categories 
+and provide a feature to display all products in a category, sorted by price. 
+How will you ensure data integrity, optimize search functionality, and implement sorting?
+
+Scenario:
+
+You are developing an inventory management system that tracks products by their ID, name, price, and quantity 
+and organizes them into categories (e.g., electronics, groceries). 
+Each category contains a unique set of products, with no duplicate ID allowed within the same category. 
+The system should allow users to:
+
+The system must support product addition, removal, and updates.
+Search for products using a partial match of their name across all categories.
+Display all products within a category, sorted by price from lowest to highest.
+
+Steps to Implement:
+
+Use a Map for Categorization:
+Implement a Map where the key represents the product category (e.g., "Electronics", "Groceries") 
+and the value is a Set of products, ensuring each product has attributes like ID, name, price, and quantity.
+Use a Set to ensure unique product IDs within each category.
+Adding, Removing, and Updating Products:
+Write methods to add a new product to a category, ensuring no duplicate product IDs exist within the Set.
+Implement methods to remove products from a category and update their details such as price or quantity.
+Search Products by Partial Name:
+Develop a search feature that allows users to search across all categories using a partial match on product names.
+Discuss the complexity of this search operation and suggest potential optimizations, such as using a search index or filtering techniques.
+Sorting Products by Price:
+Implement a feature to sort all products within a category by price, from lowest to highest.
+Ensure the sorted list is returned without affecting the underlying Set, as Sets do not maintain order. 
+Consider how to handle multiple products with the same price.
+*/
+
+package Assesment_Oct_3;
+
+public class Main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

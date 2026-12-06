@@ -1,0 +1,153 @@
+package Sep_13;
+
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
+import java.time.temporal.ChronoUnit;
+import java.util.*;
+
+abstract class MediaItem{
+	public String title[]= {"Book1","Book2","Book3"};
+	public String author[] = {"Author1","Author2","Author3"};
+	public String[] publicationDate ={"27/12/2019", "26/02/2003", "11/10/2011"};
+	
+	abstract void getDetails(); 
+	abstract void calculateLateFee();
+}
+
+interface Borrowable{
+	String borrow(String string);
+	String returnItem();
+}
+
+// Concrete class
+class Book extends MediaItem implements Borrowable{
+	
+	public int[] isBookNumber= {1,2,3};
+	private String bookToBorrow;
+	
+	@Override
+	public String borrow(String bookToBorrow) {
+		for(int i=0; i<title.length; i++) {
+			if(bookToBorrow.equals(title[i])) {
+				return "You borrowed " + bookToBorrow;
+			}
+		}
+		return "book not found";
+		
+		
+	}
+
+	@Override
+	public String returnItem() {
+		Scanner sc = new Scanner(System.in);
+		DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-mm-dd");
+		
+		System.out.println("Enter the date you have borrowed the book (yyyy-mm-dd): ");
+		String dateOfBorrow = sc.nextLine();
+		LocalDate firstDate = LocalDate.parse(dateOfBorrow, formatter);
+		
+		System.out.println("Enter the date of return (yyyy-mm-dd) : ");
+		String dateOfReturn = sc.nextLine();
+		LocalDate returndate = LocalDate.parse(dateOfReturn, formatter);
+		
+		long noOfDays = ChronoUnit.DAYS.between(firstDate, returndate);
+		
+		System.out.println("You have borrowed this book for " + noOfDays + " days");
+				
+		return null;
+	}
+
+	@Override
+	void getDetails() {
+		for(int i=0; i<title.length; i++) {
+			System.out.print(title[i] + " ");
+		}
+		System.out.println();
+		for(int i=0; i<author.length; i++) {
+			System.out.print(author[i] + " ");
+		}
+		System.out.println();
+		for(int i=0; i<publicationDate.length; i++) {
+			System.out.print(publicationDate[i] + " ");
+		}
+		System.out.println();
+		for(int i=0; i<isBookNumber.length; i++) {
+			System.out.print(isBookNumber[i] + " ");
+		}
+		System.out.println();
+		
+//		System.out.println(author);
+//		System.out.println(publicationDate);
+//		System.out.println(isBookNumber);
+	}
+
+	@Override
+	void calculateLateFee() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	
+}
+
+public class Question1 {
+
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		
+		MediaItem book = new Book();
+		book.getDetails();
+		
+		
+		System.out.println("Enter the book to borrow (Enter book Title) : " );
+		String bookToBorrow = sc.nextLine();
+		
+		
+		
+//		System.out.println("You have borrowed " + bookToBorrow + " this book. Please return in 7 days or late fees will be charged");
+//		System.out.println("late fees for 1 day : 10 Rupees");
+		
+		Borrowable bookBorrow = new Book();
+		System.out.println(bookBorrow.borrow(bookToBorrow));
+		
+		System.out.println("Enter the book to return : ");
+		String returnBook = sc.nextLine();
+		
+		Borrowable returnBookBlock = new Book();
+		System.out.println(returnBookBlock.returnItem());
+	}
+
+}
+
+//class Magazine extends MediaItem implements Borrowable{
+//
+//	public int issueNumber;
+//	
+//	@Override
+//	public void borrow() {
+//		// TODO Auto-generated method stub
+//		
+//	}
+//
+//	@Override
+//	public String returnItem() {
+//		return null;
+//		// TODO Auto-generated method stub
+//		
+//	}
+//
+//	@Override
+//	void getDetails() {
+//		
+//		// TODO Auto-generated method stub
+//		
+//	}
+//
+//	@Override
+//	void calculateLateFee() {
+//		// TODO Auto-generated method stub
+//		
+//	}
+//	
+//}

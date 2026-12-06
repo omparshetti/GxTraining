@@ -1,0 +1,17 @@
+@charset "UTF-8";
+
+body {
+	color: green;
+	background-color: yellow;
+	display : flex;
+	justify-content: center;
+}
+.menu-containers ul{
+	display: flex;
+	list-style-type: none;
+
+}
+
+.menu-containers ul li{
+	padding: 5px;
+}

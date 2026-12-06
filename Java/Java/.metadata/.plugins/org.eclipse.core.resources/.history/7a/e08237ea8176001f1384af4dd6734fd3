@@ -1,0 +1,69 @@
+
+// 7.You are tasked with developing a Java program that performs multiple file handling operations for a student records management system. The operations should include:
+//		1.Reading from an input file:
+//		  The file contains student records in the following format:
+//		  StudentID, Name, Grade
+//		2.Writing to an output file:
+//		  Write the sorted student records (sorted by Grade in descending order) to an output file in the same format.
+// 		3.Calculating the average grade:
+//		  Calculate the average grade of all students and append this information at the end of the output file.
+//		4.File Append Operation:
+//		  After calculating the average grade, check if any student has a grade below the average. Append a line to the output file 
+//		  indicating how many students are below the average, with the following format:
+//		  Format: Number of students below average: X
+// 		5.Exception Handling:
+//		  Ensure the program handles exceptions properly for scenarios like the file not found, input format mismatch, or any file-related I/O errors.
+
+ 
+
+package Sep_19;
+
+class StudentQ7{
+	int id;
+	String name;
+	String grade;
+	
+	StudentQ7(int id, String name, String grade){
+		this.id=id;
+		this.name=name;
+		this.grade=grade;
+	}
+	
+	int getId(){
+		return id;
+	}
+	
+	String getName(){
+		return name;
+	}
+	
+	String getGrade() {
+		return grade;
+	}
+	
+	void setId(int id) {
+		this.id=id;
+	}
+	
+	void setName(String name) {
+		this.name=name;
+	}
+	
+	void setGrade(String grade) {
+		this.grade = grade;
+	}
+	
+	public String toString() {
+		return id + "," + name + "," + grade;
+	}
+}
+
+public class Question7 {
+
+	public static void main(String[] args) {
+		
+		
+
+	}
+
+}

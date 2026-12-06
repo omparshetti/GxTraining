@@ -1,0 +1,11 @@
+package com.endava.dec8;
+
+public final class Main {
+	
+	private final int id;
+	private final String name;
+	private final int age;
+	
+	
+
+}

@@ -1,0 +1,10 @@
+package October_22;
+
+public class CompletableFutureEx {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

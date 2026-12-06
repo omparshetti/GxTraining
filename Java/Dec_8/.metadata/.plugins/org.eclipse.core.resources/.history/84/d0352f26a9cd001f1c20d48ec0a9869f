@@ -1,0 +1,28 @@
+package com.endava.dec8;
+
+import java.util.List;
+import java.util.function.Function;
+import java.util.function.Predicate;
+
+public class DivisibleBy2and3 {
+
+	public static void main(String[] args) {
+
+		List<Integer> numbers = List.of(1, 2, 3, 4, 5, 6, 7, 12, 9);
+//
+//		Predicate<Integer> predicate = number -> number % 2 == 0 && number % 3 =;= 0;
+//		numbers.stream().filter(predicate).forEach(System.out::println);
+		
+	
+		
+		Function<Integer, Integer> isDivisibleBy2 = x -> x%2;
+		Function<Integer, Integer> isDivisibleBy3 = x -> x%3;
+		
+		for (int num : numbers) {
+			if(isDivisibleBy2.apply(num) == 0 && isDivisibleBy3.apply(num) == 0) {
+				System.out.println(num + " is Divisible by both 2 and 3");
+			}
+		}
+	}
+
+}

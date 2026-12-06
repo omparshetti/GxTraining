@@ -1,0 +1,5 @@
+Title: The Great Gatsby; Author: F. Scott Fitzgerald; Year: 1925
+Title: To Kill a Mockingbird; Author: Harper Lee; Year: 1960
+Title: War and Peace; Author: Leo Tolstoy; Year: 1869
+Title: The Catcher in the Rye; Author: J.D. Salinger; Year: 1951
+Title: Pride and Prejudice; Author: Jane Austen; Year: 1813

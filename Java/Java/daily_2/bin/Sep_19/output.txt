@@ -1,0 +1,5 @@
+102, Virat Kohli, 90.0
+101, Om Parshetti, 85.0
+103, Hi Hello, 78.0
+Average grade: 84.33333333333333
+Number of students below average: 1

@@ -1,0 +1,4 @@
+{
+"traffic" : { "road_name": "Outer Ring Road", "congestion_level": "severe" },
+"airQuality": { "status": "Moderate" }
+}

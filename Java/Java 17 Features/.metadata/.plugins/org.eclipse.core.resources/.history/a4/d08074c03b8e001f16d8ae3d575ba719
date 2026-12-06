@@ -1,0 +1,44 @@
+package java17Features;
+
+import java.util.ArrayList;
+
+interface Operation {
+	int operation(int a, int b);
+}
+
+public class LambdExampleOne {
+
+	public static void main(String[] args) {
+
+		ArrayList<Integer> arrayList = new ArrayList<Integer>();
+
+		arrayList.add(3);
+		arrayList.add(4);
+		arrayList.add(5);
+		arrayList.add(6);
+		arrayList.add(7);
+
+		// here lambda is used for printing the values
+		arrayList.forEach(n -> System.out.print(n + " "));
+		System.out.println();
+
+		// printing even numbers
+		arrayList.forEach(n -> {
+			if (n % 2 == 0) {
+				System.out.print(n + " ");
+			}
+		});
+
+		// adding two integers by using functional interface and lambda expression
+		Operation addition = (a, b) -> a + b;
+		System.out.println("/n" + addition.operation(4, 5));
+		
+		// second way - make the method in the interface as void and execute it
+//		Operation addition = (a, b) -> System.out.println(a + b);
+//		addition.operation(4, 5);
+		
+		
+		
+	}
+
+}

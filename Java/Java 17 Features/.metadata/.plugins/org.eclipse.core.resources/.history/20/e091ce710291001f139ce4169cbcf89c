@@ -1,0 +1,3 @@
+module SecondModule {
+	requires FirstModule;
+}

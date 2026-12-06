@@ -1,0 +1,29 @@
+package Oct_3;
+
+import java.util.concurrent.CompletableFuture;
+import java.util.function.Supplier;
+
+//class Async{
+//	
+//}
+
+public class AsyncExample {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		System.out.println("Info : ");
+		
+		CompletableFuture<String> future = CompletableFuture.supplyAsync(()->{
+			return "Hi This is Om";
+		}).thenApply(result -> result + " From GalaxE");
+		
+		CompletableFuture<Void> future2 = CompletableFuture.runAsync(()->{
+			System.out.println("I Am From Solapur");
+		});
+		
+		System.out.println(future.join());
+		System.out.println(future2);
+	}
+
+}
